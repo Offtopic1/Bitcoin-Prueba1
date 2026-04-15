@@ -1,0 +1,32 @@
+.main-table-container{
+    width: 50%;
+    align-items: center;
+    margin: 0 auto;
+    scrollbar-width: none;
+}
+
+.product-cards--container{
+    display: flex;
+    width: 930px;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 0 auto;
+    height: auto;
+}
+
+.product-card:hover{
+    transform: scale(1.3);
+    transition: 0.3s ease;
+    background-color: black;
+}
+
+.plans-container--slider{
+    display: flex;
+    width: 930px;
+    margin: 0 auto;
+}
+
+.plans-container--slider:hover{
+    transform: scale(1.3);
+    transition: 0.3s ease;
+}
